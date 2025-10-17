@@ -1,0 +1,15 @@
+{
+  "name": "cli-projects",
+  "version": "1.0.0",
+  "description": "hello",
+  "main": "weather.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "kumail",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
